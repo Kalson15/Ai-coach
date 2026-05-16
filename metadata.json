@@ -1,0 +1,8 @@
+{
+  "name": "FinCoach AI",
+  "description": "An advanced AI-powered personal finance coach that analyzes spending, tracks goals, and provides personalized investment recommendations with predictive analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
